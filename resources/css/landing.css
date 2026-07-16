@@ -1,0 +1,579 @@
+/* ===================================================
+   LANDING PAGE - SiSehat Mahasiswa
+   =================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f3f7ff;
+
+    color:#1f2937;
+
+}
+
+/* ===================================================
+   CONTAINER
+   =================================================== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ===================================================
+   NAVBAR
+   =================================================== */
+
+.navbar{
+
+    background:#ffffff;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.05);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+}
+
+.navbar .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:85px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo-icon{
+
+    width:54px;
+
+    height:54px;
+
+    border-radius:15px;
+
+    background:#2563eb;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+
+    font-size:25px;
+
+}
+
+.logo-text h2{
+
+    color:#2563eb;
+
+    font-size:20px;
+
+}
+
+.logo-text span{
+
+    color:#555;
+
+    font-size:15px;
+
+}
+
+.menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:22px;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-weight:600;
+
+}
+
+.btn-daftar{
+
+    background:#2563eb;
+
+    color:white !important;
+
+    padding:12px 28px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.btn-daftar:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ===================================================
+   HERO
+   =================================================== */
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:80px;
+
+    min-height:calc(100vh - 85px);
+
+    padding:80px 0;
+
+}
+
+.hero-left{
+
+    flex:1;
+
+}
+
+.hero-right{
+
+    flex:1;
+
+}
+
+/* ===================================================
+   BADGE
+   =================================================== */
+
+.badge{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:12px 24px;
+
+    border-radius:999px;
+
+    font-weight:700;
+
+    font-size:14px;
+
+    margin-bottom:28px;
+
+}
+
+/* ===================================================
+   TITLE
+   =================================================== */
+
+.hero h1{
+
+    font-size:68px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#1f2937;
+
+    margin-bottom:30px;
+
+}
+
+/* ===================================================
+   PARAGRAPH
+   =================================================== */
+
+.hero p{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    color:#5b6472;
+
+    margin-bottom:40px;
+
+}
+
+/* ===================================================
+   BUTTON
+   =================================================== */
+
+.hero-button{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:#fff !important;
+
+    text-decoration:none;
+
+    padding:18px 38px;
+
+    border-radius:14px;
+
+    font-weight:700;
+
+    font-size:18px;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+}
+
+.hero-button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 20px 35px rgba(37,99,235,.30);
+
+}
+
+/* ===================================================
+   CARD
+   =================================================== */
+
+.card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    margin-bottom:22px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h2{
+
+    font-size:28px;
+
+    margin-bottom:12px;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    color:#555;
+
+    line-height:1.7;
+
+}
+
+/* ===================================================
+   FOOTER
+   =================================================== */
+
+.footer{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+    padding:28px;
+
+    margin-top:80px;
+
+}
+
+/* ===================================================
+   RESPONSIVE
+   =================================================== */
+
+@media(max-width:992px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:50px;
+
+    }
+
+    .hero h1{
+
+        font-size:48px;
+
+    }
+
+    .hero p{
+
+        font-size:18px;
+
+    }
+
+    .navbar .container{
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        gap:15px;
+
+        height:auto;
+
+        padding:20px 0;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero{
+
+        padding:60px 0;
+
+    }
+
+    .hero h1{
+
+        font-size:36px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .hero-button{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .card h2{
+
+        font-size:20px;
+
+    }
+
+    .card p{
+
+        font-size:15px;
+
+    }
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about{
+    padding:140px 0 100px;
+}
+
+.about-container{
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:70px;
+    align-items:center;
+
+}
+
+.section-badge{
+
+    display:inline-block;
+    background:#dbeafe;
+    color:#2563eb;
+    padding:10px 22px;
+    border-radius:999px;
+    font-weight:700;
+    margin-bottom:20px;
+
+}
+
+.about h2{
+
+    font-size:46px;
+    margin-bottom:25px;
+    line-height:1.25;
+
+}
+
+.section-desc{
+
+    font-size:18px;
+    line-height:1.9;
+    color:#666;
+    margin-bottom:45px;
+
+}
+
+.feature-item{
+
+    display:flex;
+    gap:22px;
+    margin-bottom:35px;
+
+}
+
+.icon{
+
+    width:65px;
+    height:65px;
+
+    background:#eef4ff;
+
+    border-radius:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:30px;
+
+    flex-shrink:0;
+
+}
+
+.feature-item h3{
+
+    font-size:24px;
+    margin-bottom:10px;
+
+}
+
+.feature-item p{
+
+    color:#666;
+    line-height:1.8;
+    font-size:17px;
+
+}
+
+.about-right{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+.stat-card{
+
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.stat-card h2{
+
+    font-size:42px;
+    color:#2563eb;
+    margin-bottom:10px;
+
+}
+
+.stat-card span{
+
+    font-size:18px;
+    color:#666;
+    display:block;
+
+}
+
+
+/* Jarak Hero ke About */
+
+.hero{
+    padding-bottom:150px;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:120px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .about-container{
+
+        grid-template-columns:1fr;
+        gap:60px;
+
+    }
+
+    .about h2{
+
+        font-size:34px;
+
+    }
+
+}
+}
